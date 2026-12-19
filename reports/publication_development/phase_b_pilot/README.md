@@ -1,6 +1,6 @@
-# December 2026 retrieval pilot
+# HeartTrialTwin retrieval benchmark
 
-The HeartTrialTwin December study asks whether bounded graph expansion changes
+The HeartTrialTwin retrieval study asks whether bounded graph expansion changes
 evidence retrieval for questions that require multiple records. The pilot uses
 48 predefined questions and a shared structured request format. A saved
 exploratory run recorded 192 executions across four methods. That count describes

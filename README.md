@@ -133,9 +133,9 @@ remains BLOCKED.** This status-snapshot conditional assessment is not a validate
 ongoing-trial forecast. It is distinct from the older 462-record classification
 experiment. [V1 report](V1_INDEPENDENT_EVALUATION_REPORT.md).
 
-## December 2026 retrieval research
+## Retrieval benchmark and evaluation framework
 
-The December pilot compares direct structured lookup, TF-IDF, MiniLM and
+The retrieval pilot compares direct structured lookup, TF-IDF, MiniLM and
 bounded graph expansion under a shared evidence budget and citation policy.
 A saved exploratory run covered 48 predefined questions and 192
 question–method executions. Reference labels are **provisional and AI-assisted**.
@@ -145,7 +145,7 @@ The source package provides methodology, retrieval and evaluation code, and
 runnable synthetic tests. Benchmark items, reference answers, reviewer
 materials and method-level scores are held for independent review. Full replay
 requires separately authorized pinned evidence and model assets.
-[December research and reproduction guide](reports/publication_development/phase_b_pilot/README.md)
+[Retrieval benchmark and reproduction guide](reports/publication_development/phase_b_pilot/README.md)
 
 ## Run the public evidence-replay demo
 
