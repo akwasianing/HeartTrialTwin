@@ -1,4 +1,4 @@
-# December retrieval pilot methodology
+# Retrieval benchmark methodology
 
 ## Corpus and research scope
 

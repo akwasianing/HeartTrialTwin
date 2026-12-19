@@ -1,4 +1,4 @@
-# December pilot reproducibility
+# Retrieval benchmark reproducibility
 
 From the repository root, use Python 3.12 or later.
 
